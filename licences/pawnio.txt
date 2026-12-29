@@ -1,0 +1,9 @@
+PawnIO 2.2.0, Copyright (C) namazso. https://pawnio.eu
+The official setup, unmodified. Its author allows it to be redistributed unmodified.
+Source of the driver: https://github.com/namazso/PawnIO (GPL-2.0-or-later with an exception for programs that use it through device IO control only, as Notch does)
+
+PawnIO Modules 0.2.12 (IntelMSR.bin, AMDFamily17.bin), Copyright (C) 2025 namazso, LGPL-2.1-or-later, unmodified.
+Source: https://github.com/namazso/PawnIO.Modules/tree/0.2.12
+Licence: pawnio-modules-LGPL.txt
+
+Both are used only if you turn on the CPU temperature in the settings.
